@@ -1,0 +1,69 @@
+# dependencies
+node_modules
+/.pnp
+.pnp.*
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files
+.env*
+!.env.example
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# logs
+*.log
+server.log
+dev.log
+dev.out.log
+
+# Agent/tooling files (not part of FleetHub)
+/skills/
+/.zscripts/
+/examples/
+/mini-services/
+/worklog.md
+/fleethub-local/
+/download/
+/upload/
+/test-results/
+/daemon.js
+/fleet-server.js
+/proxy-server.js
+/static-server.js
+/run-server.sh
+/start.sh
+/start-fleet.sh
+/start-server.sh
+/watchdog.sh
+/Caddyfile
+
+# e2e test results
+/test-results/
+
+# lock files (prefer bun.lock)
+package-lock.json
+
+# z-ai config
+.z-ai-config
+.claude
